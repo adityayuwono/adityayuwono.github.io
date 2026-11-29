@@ -3,28 +3,28 @@
   "files": [
     {
       "path": "cozysushi/Build/cozysushi.data.unityweb",
-      "size": 187053282,
-      "sha256": "99150f279d90b276b61671698e398b932e9a7d279aa50d13aeb38db12010d552",
+      "size": 203333432,
+      "sha256": "3687b46769e98e3fcd063c4a394f880524ba706cd0fb8b4db33417e1c36e10d3",
       "parts": [
         {
           "name": "d89d2bee0055e426.0000.part",
           "size": 52428800,
-          "sha256": "2449a7f6315b03439298f093216e2e9cf5dde98d027294cc1f0b9885a66012c3"
+          "sha256": "94e6d459a218f88aa0616df3e994b9b7e690c4391bdc73f47b5bce6f6ee446c6"
         },
         {
           "name": "d89d2bee0055e426.0001.part",
           "size": 52428800,
-          "sha256": "355f666aa3e086e1b903e75b4f91a055dc1f664c9a25249d4f776838730184d1"
+          "sha256": "752536115b71cdacbdec60041bc46e9f924066851f8463ab9bc5da412c0ccb73"
         },
         {
           "name": "d89d2bee0055e426.0002.part",
           "size": 52428800,
-          "sha256": "88b3ae5a80ddebb5c7492dfcc48d7f5f108a2901f3ba2e75189eb08703e8abc5"
+          "sha256": "6a52090a7e4329d8dd45348ada084fa379cd5fcf7b4b809b224b8bde13f18582"
         },
         {
           "name": "d89d2bee0055e426.0003.part",
-          "size": 29766882,
-          "sha256": "085be7a9e6a37cf702177a1f8a0e2b6a5187145a9e04922605eaf3ee3abecfbd"
+          "size": 46047032,
+          "sha256": "0cc52756dec34c015d4b56f64a0d0ca0dbe58935f9a33fb7ca3b1fc5117febe0"
         }
       ]
     }
