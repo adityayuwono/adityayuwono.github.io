@@ -9,6 +9,7 @@ permissions:
   contents: read
   pages: write
   id-token: write
+  actions: write
 
 concurrency:
   group: github-pages
@@ -34,6 +35,19 @@ jobs:
       - uses: actions/upload-pages-artifact@v4
         with:
           path: ${{ runner.temp }}/site
+      # The ~800 MB upload sometimes retries and leaves two "github-pages"
+      # artifacts in one run (a re-run of a failed job does the same).
+      # deploy-pages refuses more than one, so keep only the newest.
+      - name: Remove duplicate github-pages artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ids=$(gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts?name=github-pages&per_page=100" \
+            --jq '.artifacts | sort_by(.created_at) | reverse | .[1:] | .[].id')
+          for id in $ids; do
+            echo "Deleting duplicate artifact $id"
+            gh api -X DELETE "repos/${{ github.repository }}/actions/artifacts/$id"
+          done
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
